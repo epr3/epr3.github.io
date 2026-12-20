@@ -28,7 +28,7 @@
     "@astrojs/check": "0.9.10",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.12",
     "@typescript-eslint/parser": "^8.76.0",
     "@unocss/astro": "66.14.0",
     "@unocss/preset-web-fonts": "^66.14.0",

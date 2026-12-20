@@ -4,7 +4,7 @@
   "packageManager": "pnpm@11.29.1",
   "version": "1.0.0",
   "engines": {
-    "node": ">=22.22.3"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "dev": "astro dev",
